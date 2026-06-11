@@ -1,0 +1,52 @@
+li a{
+  text-decoration: none;
+  font-size: 30px;
+}
+li{
+  display: flex;
+  justify-content: right;
+  margin-right:40px;
+}
+
+
+body{
+  background-color: rgb(255, 255, 255);
+}
+
+.dashboard{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  margin-top:40px;
+  gap:20px;
+}
+
+.balanceCard{
+  width:300px;
+  padding:20px;
+  border-radius:12px;
+  background:white;
+  box-shadow:0 4px 10px rgba(0,0,0,0.15);
+  text-align:center;
+}
+
+.balanceCard h3{
+  color:gray;
+  margin-bottom:10px;
+}
+
+.balanceCard h1{
+  font-size:40px;
+  margin:0;
+  color:#16a34a;
+}
+
+.addBtn{
+  padding:12px 24px;
+  border:none;
+  border-radius:8px;
+  background:#2563eb;
+  color:white;
+  cursor:pointer;
+  font-size:16px;
+}
